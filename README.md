@@ -21,7 +21,7 @@ This application was created using Node, Express, and React by Connor Bernard at
 ### SERVER CONFIG
 
 1. Open the /api/config/default.json config file
-2. Fill out the server section with the port of the API
+2. The API port is not in this file — set `API_PORT` in the root `.env` (compose passes it to the API as `PORT`), or set `PORT` directly when running the API with Node
 3. Fill in the spreadsheet section with:
     1. The spreadsheet ID (found in the sheet URL)
     2. The scopes (only change this if the API needs more than readonly access)
